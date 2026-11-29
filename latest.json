@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  5,
-    "file":  "updates/rev-5.bmupdate",
-    "sha256":  "CE919C65DFE570DFC55B760F6CA35A3740F26FA928989B41D5178FED0B4A0DC0",
-    "notes":  "feat: add workshop mode, fix returns and delivery cancellation, refresh iconic POS"
+    "revision":  6,
+    "file":  "updates/rev-6.bmupdate",
+    "sha256":  "411AB3EF1BFFC103AC4A076BF537A036882451ED4D68C381BE931D6ACE290599",
+    "notes":  "feat: add POS services display setting and navbar toggle on iconic POS"
 }
