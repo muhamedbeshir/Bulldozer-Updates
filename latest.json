@@ -1,6 +1,6 @@
-﻿{
-    "revision":  6,
-    "file":  "updates/rev-6.bmupdate",
-    "sha256":  "411AB3EF1BFFC103AC4A076BF537A036882451ED4D68C381BE931D6ACE290599",
-    "notes":  "feat: add POS services display setting and navbar toggle on iconic POS"
+{
+  "revision": 7,
+  "file": "updates/rev-7.bmupdate",
+  "sha256": "991514985EAFBFD1483C4EE6506823191C17144A79378FB9E6C53DA4AA014A04",
+  "notes": "تحديث تجريبي للتأكد من وصول التحديثات تلقائياً (بدون تغييرات في البرنامج)"
 }
