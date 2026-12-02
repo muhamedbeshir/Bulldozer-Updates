@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  8,
-    "file":  "updates/rev-8.bmupdate",
-    "sha256":  "90705EFB3762C87AAF915DF7A902A3B09455BCFC21525DD6657DB8E1E0CA7781",
-    "notes":  "feat: fix cash and returns accounting, touch POS upgrade, bulk barcodes"
+    "revision":  9,
+    "file":  "updates/rev-9.bmupdate",
+    "sha256":  "976BC915079205967486267A95B04606D5F348694DD837F74C350FDC71560DAE",
+    "notes":  "feat: add InstaPay and wallet payments, services report and split invoices"
 }
