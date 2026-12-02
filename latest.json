@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  9,
-    "file":  "updates/rev-9.bmupdate",
-    "sha256":  "976BC915079205967486267A95B04606D5F348694DD837F74C350FDC71560DAE",
-    "notes":  "feat: add InstaPay and wallet payments, services report and split invoices"
+    "revision":  10,
+    "file":  "updates/rev-10.bmupdate",
+    "sha256":  "39DF939D990370D43E0431230DF735769A1B30A1CDD2BAA693A2E9121354D951",
+    "notes":  "feat: add a setting to hide barcode printing and remove duplicate menu links"
 }
