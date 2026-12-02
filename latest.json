@@ -1,6 +1,6 @@
-{
-  "revision": 7,
-  "file": "updates/rev-7.bmupdate",
-  "sha256": "991514985EAFBFD1483C4EE6506823191C17144A79378FB9E6C53DA4AA014A04",
-  "notes": "تحديث تجريبي للتأكد من وصول التحديثات تلقائياً (بدون تغييرات في البرنامج)"
+﻿{
+    "revision":  8,
+    "file":  "updates/rev-8.bmupdate",
+    "sha256":  "90705EFB3762C87AAF915DF7A902A3B09455BCFC21525DD6657DB8E1E0CA7781",
+    "notes":  "feat: fix cash and returns accounting, touch POS upgrade, bulk barcodes"
 }
