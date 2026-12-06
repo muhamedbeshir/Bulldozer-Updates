@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  13,
-    "file":  "updates/rev-13.bmupdate",
-    "sha256":  "D599B06CFCE12CF18C18B69C4F544B4B90505CA5D128A29E1F1231D8A164D1D1",
-    "notes":  "feat: add copyable AI prompt to MCP tokens page, remove tokens link from navbar"
+    "revision":  14,
+    "file":  "updates/rev-14.bmupdate",
+    "sha256":  "D460393ECC762CC3FC0F64C938661BC75BD326CADCF311EF314D83BCAD9FA787",
+    "notes":  "feat: create the MCP token directly from the AI prompt card"
 }
