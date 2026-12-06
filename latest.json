@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  11,
-    "file":  "updates/rev-11.bmupdate",
-    "sha256":  "748368CDEA47375D9779915316A74DA499170B50AEAD78469AFCAF7B1BFBC974",
-    "notes":  "feat: clearer products/services split on invoices and three new thermal designs"
+    "revision":  12,
+    "file":  "updates/rev-12.bmupdate",
+    "sha256":  "7449A107EC1BDD9EC1A605B7411C2D720E515721C41CED3741508A7F5B94381C",
+    "notes":  "feat: add MCP assistant server, move sales/purchase logic into services, fix advances and salaries"
 }
