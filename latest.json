@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  12,
-    "file":  "updates/rev-12.bmupdate",
-    "sha256":  "7449A107EC1BDD9EC1A605B7411C2D720E515721C41CED3741508A7F5B94381C",
-    "notes":  "feat: add MCP assistant server, move sales/purchase logic into services, fix advances and salaries"
+    "revision":  13,
+    "file":  "updates/rev-13.bmupdate",
+    "sha256":  "D599B06CFCE12CF18C18B69C4F544B4B90505CA5D128A29E1F1231D8A164D1D1",
+    "notes":  "feat: add copyable AI prompt to MCP tokens page, remove tokens link from navbar"
 }
