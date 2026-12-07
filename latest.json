@@ -1,6 +1,6 @@
-﻿{
-    "revision":  15,
-    "file":  "updates/rev-15.bmupdate",
-    "sha256":  "204B5B5EB838EF91EABD86EE1294B3FE4C70001C4207DCC7FF5737A3FA012744",
-    "notes":  "feat: choose the invoice font separately and load it in every print layout"
+{
+  "revision": 16,
+  "file": "updates/rev-16.bmupdate",
+  "sha256": "086EADF33A130CD39F325797437D65C138717E795D8D338B26421FDCB4257308",
+  "notes": "fix: startup error from missing packages; choose the invoice font"
 }
