@@ -1,6 +1,6 @@
 ﻿{
-    "revision":  14,
-    "file":  "updates/rev-14.bmupdate",
-    "sha256":  "D460393ECC762CC3FC0F64C938661BC75BD326CADCF311EF314D83BCAD9FA787",
-    "notes":  "feat: create the MCP token directly from the AI prompt card"
+    "revision":  15,
+    "file":  "updates/rev-15.bmupdate",
+    "sha256":  "204B5B5EB838EF91EABD86EE1294B3FE4C70001C4207DCC7FF5737A3FA012744",
+    "notes":  "feat: choose the invoice font separately and load it in every print layout"
 }
