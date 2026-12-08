@@ -1,6 +1,6 @@
-{
-  "revision": 16,
-  "file": "updates/rev-16.bmupdate",
-  "sha256": "086EADF33A130CD39F325797437D65C138717E795D8D338B26421FDCB4257308",
-  "notes": "fix: startup error from missing packages; choose the invoice font"
+﻿{
+    "revision":  17,
+    "file":  "updates/rev-17.bmupdate",
+    "sha256":  "E64DE13BE185D4972F454E7304FEF4015F28F07EAA946170CE514BEC7AB8E9C2",
+    "notes":  "feat: show the customer\u0027s last price on the sales screen"
 }
